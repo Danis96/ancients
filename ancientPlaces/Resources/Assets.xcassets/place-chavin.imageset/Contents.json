@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "place-chavin.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

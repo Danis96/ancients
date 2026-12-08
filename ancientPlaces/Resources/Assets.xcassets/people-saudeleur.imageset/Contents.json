@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "people-saudeleur.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

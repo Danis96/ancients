@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "place-ollantaytambo.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

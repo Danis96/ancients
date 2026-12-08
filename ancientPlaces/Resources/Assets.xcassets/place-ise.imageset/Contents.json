@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "place-ise.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

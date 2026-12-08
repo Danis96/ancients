@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "people-sinhalese.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
